@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Electric Delivery Vehicles",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "Subsidizing electric delivery vehicles sounds like a good way to help the environment and support new technology.",
+  "r1": "The policy aims to reduce emissions by encouraging adoption of EVs, which can improve air quality, but the upfront costs of EVs remain a barrier for many businesses. Are you concerned about the economic impact of the subsidy program?",
+  "p2": "I was initially optimistic, but it now seems the subsidy program is complex and might mostly benefit large corporations instead of smaller local businesses.",
+  "r2": "One advantage is the potential for long-term cost savings due to lower fuel and maintenance expenses for EVs. However, the effectiveness of the policy depends on the availability of charging infrastructure. Do you think there are enough charging stations to support these vehicles?",
+  "p3": "Even with long-term savings, the charging infrastructure is a real problem. The grid might not be ready, and the subsidy might push demand before the infrastructure catches up, leading to more problems.",
+  "r3": "Increased demand for electricity could strain the power grid, necessitating upgrades and potentially increasing energy costs. On the other hand, increased EV adoption can spur innovation in battery technology and charging solutions. Does this information change how you view the policy's potential impact?",
+  "p4": "Thanks for clarifying the challenges.",
+  "r4": "You can read the government's summary report on the energy grid impact or look into local charging station development plans for more information."
+}

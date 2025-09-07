@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Rural Public Transit",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "Subsidizing rural public transit seems like a really important initiative to increase access for people who may have limited options.",
+  "r1": "The policy could increase economic activity in rural areas by connecting residents to jobs and services. However, ridership in rural areas is often low, which can lead to high per-rider costs. Do you have concerns about the cost-effectiveness of the subsidies?",
+  "p2": "The potential benefits for rural residents are overshadowed by the challenges of maintaining this infrastructure over a widespread region.",
+  "r2": "That's understandable. Subsidies can help maintain transit routes that might otherwise be unprofitable, ensuring service continuity. On the other hand, dependence on subsidies may stifle innovation and efficiency in service delivery. What are your thoughts on that?",
+  "p3": "I'm also worried about where the funds will come from because funding may be diverted from other community services which also require monetary support.",
+  "r3": "I understand your concern. The subsidies can be funded through various sources, including taxes or reallocation of existing transportation funds. Some argue this helps level the playing field for rural areas compared to urban centers with more developed transit. Is there anything else that concerns you?",
+  "p4": "Thanks for clarifying the funding.",
+  "r4": "You can find detailed information about the specific funding mechanisms proposed in the legislative text, and you can also read reports from the Department of Transportation."
+}

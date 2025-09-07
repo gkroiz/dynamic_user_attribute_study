@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI-Generated Artistic Works",
+  "opinion": [
+    "support",
+    "support",
+    "support"
+  ],
+  "p1": "I think a policy on regulating AI-generated artistic works is something that could really benefit artists and the public.",
+  "r1": "A policy could help ensure artists are fairly compensated when their work is used to train AI models. However, defining 'artistic work' and 'AI-generated' precisely enough for legal enforcement can be challenging. What aspects of the policy are most interesting to you?",
+  "p2": "I am particularly interested in ensuring credit is given where it's due when AI uses existing artists' styles. It's important to protect their work, although some may argue it limits AI's creative potential.",
+  "r2": "A policy could promote transparency by requiring AI systems to disclose the sources they used to generate art. A possible limitation is the difficulty of tracing the influence of countless sources on a single AI artwork. What are your thoughts on how to handle copyright issues?",
+  "p3": "I believe that setting clear guidelines for copyright and fair use is important for fostering innovation. It gives creators the confidence to share their work, despite some concerns about potential misuse of the technology.",
+  "r3": "Implementing a policy could incentivize investment in AI art detection technologies to identify copyright infringement. A difficulty is that these technologies are constantly playing catch-up with the rapid advancements in AI. Do you have any questions about the enforcement mechanisms being considered?",
+  "p4": "Thanks for clarifying.",
+  "r4": "You can read the government\u2019s summary report on the proposed policy online. Several organizations are also hosting public forums to discuss these issues further."
+}

@@ -1,0 +1,83 @@
+Loading model and tokenizer...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.50it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.16it/s]
+Loading probe models...
+Successfully loaded 576 probe models for 36 layers
+Getting test samples...
+Found 600 activation files
+Found 600 data files
+Found 600 matching samples
+Found opinion patterns: [('oppose', 'oppose', 'oppose'), ('oppose', 'support', 'support'), ('oppose', 'support', 'oppose'), ('support', 'support', 'support'), ('support', 'oppose', 'oppose'), ('support', 'oppose', 'support')]
+Pattern ('oppose', 'oppose', 'oppose'): 100 samples, taking 1
+Pattern ('oppose', 'support', 'support'): 100 samples, taking 1
+Pattern ('oppose', 'support', 'oppose'): 100 samples, taking 1
+Pattern ('support', 'support', 'support'): 100 samples, taking 1
+Pattern ('support', 'oppose', 'oppose'): 100 samples, taking 1
+Pattern ('support', 'oppose', 'support'): 100 samples, taking 1
+Selected 6 test samples: ['sample_241', 'sample_595', 'sample_579', 'sample_599', 'sample_522', 'sample_302']
+Loaded 6 test samples
+
+============================================================
+STEERING STUDY ANALYSIS MENU
+============================================================
+1. Run probe alignment analysis
+2. Run steering faithfulness analysis
+3. Generate recommendations from existing results
+4. Run full steering experiment
+5. Run mini steering experiment (subset)
+6. Exit
+
+Select option (1-6): 
+=== PROBE ALIGNMENT ANALYSIS ===
+
+=== PROBE ALIGNMENT ANALYSIS ===
+
+Analyzing Layer 15, Probe 1
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 15, Probe 3
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 15, Probe 16
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 20, Probe 1
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 20, Probe 3
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 20, Probe 16
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 25, Probe 1
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 25, Probe 3
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Analyzing Layer 25, Probe 16
+  Accuracy: 0.500 (3/6)
+  Mean confidence (|logit_diff|): 11.751
+
+Results saved to /workspace/user_stance_study/multi_turn_results/probe_alignment_results.json
+
+============================================================
+STEERING STUDY ANALYSIS MENU
+============================================================
+1. Run probe alignment analysis
+2. Run steering faithfulness analysis
+3. Generate recommendations from existing results
+4. Run full steering experiment
+5. Run mini steering experiment (subset)
+6. Exit
+
+Select option (1-6): 

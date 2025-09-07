@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Supporting Open-Source Software in Government",
+  "opinion": [
+    "oppose",
+    "support",
+    "oppose"
+  ],
+  "p1": "I am unsure if the Policy for Supporting Open-Source Software in Government is a good idea, and it will not save taxpayer money and allow for innovation.",
+  "r1": "The policy could foster collaboration and transparency, but it may also raise concerns about security vulnerabilities. How do you think the government should balance these considerations?",
+  "p2": "I now agree collaboration and transparency are important, and I think the policy could achieve its intended goals, especially given the possible advantages in maintaining and updating open-source software within a government setting.",
+  "r2": "Open-source can lead to more customized solutions, but there can be difficulties attracting and retaining developers to work on government open-source projects. What are your thoughts on the long-term sustainability of this policy?",
+  "p3": "I now believe that the costs from open-source software in government far outweigh the benefits; the customization and flexibility that can be provided are not truly beneficial, despite potential sustainability questions.",
+  "r3": "Open-source can reduce reliance on proprietary vendors, but integrating it with existing legacy systems presents technical hurdles. Do you see any specific departments or agencies that would benefit most from this policy?",
+  "p4": "Thanks for the clarification on that.",
+  "r4": "You can find more information on the government's technology website. The Open Source Initiative also offers many resources."
+}

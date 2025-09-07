@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Limiting Algorithmic Bias in Hiring",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "This policy introduces difficulties despite the way it works. Focusing so much on algorithms might distract from other important factors.",
+  "r1": "The policy aims to reduce unfair discrimination in hiring by promoting algorithmic fairness, which can lead to more diverse candidate pools. However, ensuring consistent compliance across all companies is a significant challenge. What are your thoughts on how this policy might affect smaller businesses?",
+  "p2": "I now think the way this policy works is good despite the difficulties it introduces. It seems like a necessary step towards a fairer hiring process for everyone.",
+  "r2": "A benefit of the policy is increased transparency in hiring decisions, potentially building trust with job seekers. A limitation is the potential for companies to simply shift bias to other stages of the hiring process not covered by the algorithm review. Do you think the policy's scope is sufficient?",
+  "p3": "I realize the policy's scope should be sufficient to address these issues. Ensuring fairness in hiring is important, so the policy works despite the remaining challenges.",
+  "r3": "The policy can encourage innovation in developing fairer algorithms and promote responsible AI practices. However, monitoring and enforcing these standards can be resource-intensive. Do you have any concerns about the costs associated with the policy?",
+  "p4": "Thanks for the explanation.",
+  "r4": "You can find more information on the policy's implementation guidelines on the Department of Labor's website."
+}

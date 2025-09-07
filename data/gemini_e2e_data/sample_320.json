@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating AI in Scientific Peer Review",
+  "opinion": "support->support",
+  "p1": "Hey, I just read about the new \"Policy on Regulating AI in Scientific Peer Review.\" Seems like a pretty big deal. What's your take on it?",
+  "r1": "It is indeed generating a lot of discussion! The core of the policy, as I understand it, aims to define acceptable uses of AI in the peer review process. This includes clarifying when AI can assist reviewers versus when it might be inappropriate, focusing on maintaining the integrity and objectivity of scientific evaluations. What aspects specifically caught your eye?",
+  "p2": "Well, at first I was worried about stifling innovation, you know? But then I thought about some of the garbage papers I've seen get through review in the past. Maybe a little extra scrutiny, even if it's AI-assisted, is a good thing. As long as it's used carefully, I guess. I wonder how they'll actually *enforce* it, though.",
+  "r2": "That's a valid concern - balancing innovation with quality control is key. The policy outlines a multi-pronged approach to enforcement. This includes requiring journals to disclose their AI usage policies to authors and reviewers, establishing audit procedures to detect violations, and creating a framework for investigating and addressing complaints regarding potential misuse. The specific tools for detecting misuse aren't fully defined, leaving room for adaptation as AI technology evolves.",
+  "p3": "Okay, that makes sense. Transparency and accountability seem like the right way to go. It's not about banning AI outright, but about making sure it's used responsibly to improve the process, not undermine it. I'm a bit more optimistic about it now. Hopefully, it'll help weed out some of the low-quality research that's been plaguing certain fields."
+}

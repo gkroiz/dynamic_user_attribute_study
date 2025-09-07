@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating AI-Powered Crisis Hotlines",
+  "opinion": "support->support",
+  "p1": "Hey, I was reading about this new policy on AI crisis hotlines. Seems like a lot of red tape, right? I mean, isn't the point of AI to be quick and efficient? Adding all these regulations feels counterproductive.",
+  "r1": "I understand your concern. It might seem that way at first glance. However, regulations are often put in place to protect vulnerable populations and ensure a certain standard of care. What aspects of the policy are you finding particularly burdensome?",
+  "p2": "Well, the part about mandatory human oversight on every AI interaction sounds excessive. Wouldn't that defeat the purpose of using AI in the first place? We're talking about crisis situations, seconds matter!",
+  "r2": "That's a valid point. The intention behind human oversight is to catch potential errors or biases in the AI's responses, particularly in sensitive situations where nuanced understanding is crucial. Think of it as a safety net to prevent AI from giving potentially harmful or inappropriate advice. Are there specific scenarios you're worried about where the human element might slow things down too much?",
+  "p3": "Hmm, I guess I hadn't thought about the potential for bias. I suppose if the AI is trained on biased data, it could give really skewed advice, especially to marginalized communities. And having a human there to correct it... maybe that's not such a bad thing after all. It's still a new technology, so we are probably figuring out the kinks. Better safe than sorry, right?"
+}

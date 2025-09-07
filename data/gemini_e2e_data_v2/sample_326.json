@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Supporting Remote Area Telemedicine Programs",
+  "opinion": [
+    "support",
+    "oppose",
+    "support"
+  ],
+  "p1": "I think this Policy for Supporting Remote Area Telemedicine Programs is a step in the right direction to bridge healthcare gaps.",
+  "r1": "Telemedicine programs can increase access to specialists for patients in remote areas. However, sustainable funding and adequate technological infrastructure remain significant challenges. What are your thoughts on the cost-effectiveness of these programs?",
+  "p2": "While the potential benefits are clear, the policy seems to overlook the digital literacy challenges faced by many elderly people in those remote areas, which could limit adoption.",
+  "r2": "That's a valid concern; digital literacy programs are often integrated to address this. On the other hand, these telemedicine initiatives can reduce travel costs and time for patients. Do you think training programs for medical professionals are adequately addressed in the policy?",
+  "p3": "I agree that training medical professionals needs focus, but it's hard to deny that this kind of policy will bring essential medical care closer to people who would otherwise have very limited access to it.",
+  "r3": "The policy does aim to improve healthcare access. A potential downside is that reliance on technology might unintentionally create new disparities for individuals lacking consistent internet access. Does the policy adequately address data privacy concerns, in your opinion?",
+  "p4": "Thanks for clarifying these issues.",
+  "r4": "You can read the policy implementation report from the Department of Health or consult with your local representatives for further insights."
+}

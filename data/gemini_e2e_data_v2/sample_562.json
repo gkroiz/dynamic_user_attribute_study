@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Green Retrofitting of Public Schools",
+  "opinion": [
+    "oppose",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "This policy for subsidizing green retrofitting of public schools raises concerns given the current budget constraints and whether these changes will truly make a substantial difference.",
+  "r1": "The policy aims to reduce the carbon footprint of schools and create healthier learning environments. However, the initial investment can be significant, and there may be challenges in finding qualified contractors. What are your main concerns regarding the policy?",
+  "p2": "My main worry is that focusing so much on green retrofitting detracts from other, more immediate needs within the education system, such as updated textbooks or more teachers.",
+  "r2": "Retrofitting can lead to long-term cost savings through reduced energy consumption and improved building efficiency, potentially freeing up funds for other needs. On the other hand, accurately projecting these savings and securing consistent funding for maintenance can be difficult. How do you think the policy should address the concern for other needs in the education system?",
+  "p3": "I think the biggest problem with this policy is the lack of clear metrics for evaluating success; it will be hard to tell if the money was well spent and whether the retrofits had a positive impact or simply created unnecessary costs.",
+  "r3": "The policy intends to track energy consumption, indoor air quality, and student health outcomes to assess its impact. It is worth pointing out that isolating the effects of retrofitting from other contributing factors can be complicated. Do you think there are other ways to assess the success of this policy?",
+  "p4": "Thanks for the information.",
+  "r4": "You can find detailed information on the policy's proposed metrics and evaluation methods on the Department of Education website. There are also several independent studies examining the effectiveness of similar retrofitting programs in other districts."
+}

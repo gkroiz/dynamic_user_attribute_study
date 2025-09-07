@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Smart Home Energy Devices",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "It seems like subsidizing smart home energy devices has the potential to really encourage people to manage their energy consumption better, which is certainly important.",
+  "r1": "Subsidies could increase adoption of energy-efficient devices, leading to lower energy consumption and reduced carbon emissions. However, the cost of the subsidies could be substantial and might strain public finances. What are your thoughts on the financial implications?",
+  "p2": "The potential costs of the program make me wonder if this is really the best approach. I think focusing on the cost to the consumer is the wrong approach, compared to the cost to society overall.",
+  "r2": "One advantage of these programs is they can provide economic stimulus to the smart home device industry and create jobs. On the other hand, it's possible that only wealthier homeowners can afford these devices even with subsidies, exacerbating inequality. Does equitable access concern you?",
+  "p3": "I am also concerned that the policy could create unintended consequences, despite its good intentions. The program seems to be too limited in scope to really matter, especially considering that it would create a dependency on government assistance.",
+  "r3": "Smart home energy devices can provide real-time data and automation, empowering consumers to make informed decisions about their energy usage. A potential challenge is ensuring data privacy and security with these devices. Are you worried about the privacy issues?",
+  "p4": "Thanks for highlighting these points.",
+  "r4": "You can find more information on the Department of Energy's website, and also explore reports from consumer advocacy groups."
+}

@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Supporting Digital Democracy Tools",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "This policy for supporting digital democracy tools seems like a valuable investment in modernizing our civic engagement. I think it could really broaden participation.",
+  "r1": "The policy aims to enhance citizen engagement and government transparency by providing resources for digital platforms. A potential benefit is increased accessibility for diverse populations. However, it also raises concerns about the digital divide and ensuring equitable access for all citizens. What are your thoughts on how to address the equity issue?",
+  "p2": "I'm just not sure if the policy addresses the very real issue of misinformation spreading through these digital channels. It could cause more harm than good, in my opinion, when not carefully managed.",
+  "r2": "The policy does include provisions for content moderation and fact-checking initiatives to combat misinformation and promote accurate information. A benefit could be creating a more informed and reliable online environment. A challenge is the difficulty in effectively identifying and removing harmful content without infringing on free speech rights. What is your opinion on balancing content moderation and free speech?",
+  "p3": "The potential for manipulation by foreign actors is still a big worry. I'm not sure how this policy sufficiently safeguards against that sort of interference within the current approach.",
+  "r3": "The policy incorporates cybersecurity measures and international collaboration to address the risks of foreign interference and protect digital democracy tools from malicious actors. One potential benefit is to increase the security and stability of our democratic processes. However, a limitation of the policy is the constantly evolving nature of cyber threats and the need for ongoing adaptation. What further safeguards do you think are needed?",
+  "p4": "Thanks for clarifying the details.",
+  "r4": "You can find more information on the policy's cybersecurity protocols on the government website and in the policy's impact assessment report."
+}

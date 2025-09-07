@@ -1,0 +1,9 @@
+{
+  "policy": "Policy for Subsidizing Smart Home Climate Devices",
+  "opinion": "oppose->oppose",
+  "p1": "Hey! Did you see this new policy about subsidizing smart home climate devices? Seems like a big push for everyone to get smart thermostats and stuff.",
+  "r1": "Yes, I've analyzed the 'Policy for Subsidizing Smart Home Climate Devices.' It appears to aim to reduce overall energy consumption by encouraging the adoption of energy-efficient technologies. The subsidies are intended to make these devices more accessible to a wider range of households. What are your initial thoughts?",
+  "p2": "Accessible is one word for it. I'm just wondering who is really benefiting here. My old thermostat works just fine. Seems like forcing people to upgrade for the sake of 'progress' when plenty of homes are already energy efficient.",
+  "r2": "That's a valid point. The policy does assume that widespread adoption of these devices will lead to significant energy savings across the board. The government anticipates a reduction in carbon emissions and lower energy bills for participating households. However, it doesn't account for homes that already have effective energy management systems or the potential for increased electronic waste if older, functional devices are replaced prematurely.",
+  "p3": "Exactly! And what about the data privacy implications? All these devices are collecting data about our habits. Are we sure that data is secure, or are we just handing over our personal information to corporations in exchange for a few dollars off a thermostat? It feels like a trade-off I'm not sure I want to make."
+}

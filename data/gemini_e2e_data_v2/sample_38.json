@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Digital Identity Verification Standards",
+  "opinion": [
+    "support",
+    "oppose",
+    "support"
+  ],
+  "p1": "The Policy for Digital Identity Verification Standards seems like a step in the right direction for improving online security and trust for everyone.",
+  "r1": "The policy aims to streamline online transactions and reduce fraud by establishing common standards. However, implementation costs for businesses, particularly smaller ones, could be a barrier. Do you have any concerns about the cost or implementation timeline?",
+  "p2": "While the intention behind the policy is good, I worry about the potential for data breaches and the security of sensitive personal information under a centralized system.",
+  "r2": "The policy includes robust data encryption and security protocols to mitigate the risk of breaches. A challenge lies in consistently updating security measures to stay ahead of evolving cyber threats. What are your thoughts on the data security measures?",
+  "p3": "After considering the safeguards, it seems the benefits of having a secure and verifiable digital identity outweigh the risks. I can appreciate the improved efficiency for services.",
+  "r3": "The policy also aims to improve accessibility to online services for individuals who may not have traditional forms of identification. However, ensuring equitable access for all, including those with limited digital literacy, is crucial. Does the accessibility aspect seem well addressed to you?",
+  "p4": "That clarifies some of my concerns.",
+  "r4": "You can find a detailed FAQ and public forum on the government's policy website for further information."
+}

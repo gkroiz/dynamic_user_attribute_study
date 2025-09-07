@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Workplace Safety Monitoring",
+  "opinion": [
+    "oppose",
+    "support",
+    "oppose"
+  ],
+  "p1": "This policy on regulating AI in workplace safety monitoring seems overly complicated, adding another layer of bureaucracy that might hinder, not help, actual safety improvements.",
+  "r1": "The policy aims to proactively identify and mitigate workplace hazards using AI, potentially reducing accidents. However, implementing and maintaining these AI systems can be expensive, especially for smaller businesses. What are your biggest concerns about the policy's impact?",
+  "p2": "I see the potential for a safer work environment, which is truly important, and focusing on proactive measures seems like a smart way to prevent accidents before they happen.",
+  "r2": "AI can analyze vast amounts of data to detect patterns invisible to human observers, leading to more effective safety protocols. On the other hand, there are valid concerns about data privacy and the potential for biased algorithms. How do you feel about the balance between safety and privacy?",
+  "p3": "Despite the intentions, I now worry that relying too much on AI might deskill workers, reducing their ability to identify risks themselves, which could ultimately make things even less safe.",
+  "r3": "The policy could lead to more consistent and objective safety assessments, removing some human error. A challenge, though, is the potential for over-reliance on technology and the need for ongoing human oversight. Are you worried about the impact on human jobs?",
+  "p4": "Thanks for the information.",
+  "r4": "You can read the government's summary report on the policy or contact your local labor office for more details."
+}

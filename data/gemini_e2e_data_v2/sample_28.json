@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Biodegradable Packaging Requirements",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "This biodegradable packaging requirement seems problematic given the current infrastructure limitations and costs.",
+  "r1": "The policy promotes environmental sustainability by reducing plastic waste. However, the current infrastructure for composting and proper disposal of biodegradable materials is not yet widespread, potentially leading to them ending up in landfills anyway. Do you have any concerns about the implementation timeline?",
+  "p2": "The environmental benefits actually seem real despite the logistical hurdles that need to be cleared.",
+  "r2": "That's interesting. Biodegradable packaging can reduce reliance on fossil fuels. A key challenge is ensuring that these materials actually biodegrade in a timely manner, as some require specific conditions not always present in landfills or home composting systems. What are your thoughts on the types of materials covered?",
+  "p3": "I appreciate that some materials might need specific conditions, but the long term advantages of shifting toward this seem important.",
+  "r3": "Indeed. The policy can drive innovation in packaging technology. On the other hand, it may also increase costs for businesses, which could then be passed on to consumers. What do you think about the economic impact?",
+  "p4": "I'll consider the economic consequences then.",
+  "r4": "You can check out the city's impact assessment report on the policy for a detailed economic analysis. Also, many universities have published research on the benefits and challenges of biodegradable packaging."
+}

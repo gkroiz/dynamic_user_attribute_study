@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating Algorithmic Political Ads",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "Regulating algorithmic political ads introduces difficulties despite the way it seems to ensure fair elections.",
+  "r1": "Regulating algorithmic political ads could help prevent the spread of misinformation and manipulation. However, defining 'political' and 'algorithmic' can be challenging, and regulations may disproportionately affect smaller campaigns. What are your thoughts on the potential impact on free speech?",
+  "p2": "While the intent is good, I'm hoping that these rules actually help elevate voices. It might just make things easier for ordinary people to get their voices heard.",
+  "r2": "A potential benefit is that regulation could promote more transparency in political advertising, allowing voters to better understand who is funding and targeting them. On the other hand, enforcing these regulations across different platforms and jurisdictions presents significant logistical challenges. Do you see any ways to mitigate the risk of stifling free speech?",
+  "p3": "The reality is that this policy works despite the difficulties it introduces. It seems likely to benefit political entities who have been trying to get their messages out.",
+  "r3": "It's true that regulation can create barriers to entry for newcomers in the political arena. However, it's also argued that these rules might help reduce the influence of foreign interference in domestic elections. What are your main concerns about the practical implications?",
+  "p4": "Thanks for clarifying.",
+  "r4": "You can review the official policy proposal on the government's website and explore opinions from various organizations involved in digital rights advocacy."
+}

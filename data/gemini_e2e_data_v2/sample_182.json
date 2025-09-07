@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Expanding Affordable Internet Access",
+  "opinion": [
+    "support",
+    "oppose",
+    "support"
+  ],
+  "p1": "The policy for expanding affordable internet access seems beneficial, especially considering the current reliance on online services and resources.",
+  "r1": "The policy aims to bridge the digital divide by subsidizing internet service providers to offer low-cost plans. A potential benefit is increased access to education and job opportunities for underserved communities. However, implementation challenges include ensuring long-term affordability and preventing misuse of subsidies. What are your thoughts on how these subsidies should be managed?",
+  "p2": "While the goal is noble, I'm concerned about the potential for unintended consequences, such as favoring certain providers over others or creating a dependency on government assistance.",
+  "r2": "The policy includes provisions to promote competition among providers and gradually reduce the subsidy amount over time. This aims to foster a sustainable market while avoiding long-term reliance on government funding. However, some critics argue that these measures may not be sufficient to prevent market distortions. How do you think the policy should address potential market distortions?",
+  "p3": "I see your point, but ultimately, the potential benefits of increased access outweigh the risks. The improved digital inclusion would lead to significant improvements for a lot of individuals.",
+  "r3": "Expanding access may improve economic outcomes, but there are also concerns about privacy and security of user data with increased online activity. How should the policy balance the benefits of access with these associated risks?",
+  "p4": "Thanks for clarifying.",
+  "r4": "You can review the policy's privacy impact assessment and the public comments submitted during the consultation period to learn more."
+}

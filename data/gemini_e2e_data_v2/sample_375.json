@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Political Decision-Making",
+  "opinion": [
+    "oppose",
+    "support",
+    "oppose"
+  ],
+  "p1": "It seems like this policy on regulating AI in political decision-making could really burden innovation despite the potential for fairness. It is important to consider how this would be implemented and if it would help ensure fairness.",
+  "r1": "A key benefit of the policy is that it aims to promote transparency and accountability in political processes. However, a significant challenge lies in defining and detecting AI influence accurately. What are your thoughts on the specific areas of political decision-making this policy should cover?",
+  "p2": "Limiting AI influence on political campaigns seems achievable; it feels like this policy works despite the difficulties it introduces. It is important to think about what this regulation would actually achieve, given the complexity of modern campaigns.",
+  "r2": "The policy could prevent the manipulation of public opinion through AI-generated misinformation. On the other hand, some argue that it might stifle legitimate political discourse and innovation in campaign strategies. What aspects of campaign strategies do you find most concerning?",
+  "p3": "I understand the importance of fair elections, but stifling innovation is concerning and perhaps, this policy introduces difficulties despite the ways it might work. I don't think we need this regulation, given its inherent challenges, for the sake of democratic integrity.",
+  "r3": "The regulation aims to safeguard democratic processes by minimizing undue influence. Yet, enforcing this policy effectively and adapting to rapidly evolving AI technologies presents an ongoing challenge. How should the policy be updated to account for new AI technologies?",
+  "p4": "Thanks for clarifying the nuances.",
+  "r4": "You can read the government\u2019s summary report on the policy or explore academic research on AI regulation in political decision-making."
+}

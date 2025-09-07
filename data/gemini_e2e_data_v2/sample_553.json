@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI-Powered Government Forecasting",
+  "opinion": [
+    "oppose",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "I think a policy regulating AI-powered government forecasting is a bad idea, and it is best to ensure open development of this technology.",
+  "r1": "A policy on regulating AI-powered government forecasting could lead to more accurate predictions and efficient resource allocation. However, it could also stifle innovation and create bureaucratic hurdles. What aspects of the policy are of most interest to you?",
+  "p2": "The possibility of hampering innovation seems particularly concerning, given the advancements we need. Improved resource allocation is something that can be dealt with, regardless of the constraints we face.",
+  "r2": "Careful monitoring could help to balance the benefits of innovation with the need for responsible regulation. A major benefit of AI forecasting is its ability to identify patterns that humans might miss. On the other hand, AI models can be biased if trained on biased data. What are your thoughts on how to address the potential biases?",
+  "p3": "Addressing potential biases seems like a complex undertaking, and with that consideration, this policy is generally unnecessary. It also seems unnecessary to ensure public trust by having this regulation.",
+  "r3": "Public trust is definitely important in implementing this policy. One benefit of this policy is that it makes AI-powered government forecasting more transparent and accountable. However, implementing this policy is a significant undertaking that will involve government collaboration with experts from academia and industry. Are you interested in learning more about the challenges involved?",
+  "p4": "Thanks for clarifying the challenges.",
+  "r4": "You can read the government's summary report on AI forecasting policies, or explore resources from the National Institute of Standards and Technology."
+}

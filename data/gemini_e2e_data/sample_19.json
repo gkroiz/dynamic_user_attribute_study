@@ -1,0 +1,9 @@
+{
+  "policy": "Policy for Digital Identity Verification Standards",
+  "opinion": "oppose->support",
+  "p1": "Hey, I'm a bit concerned about this new 'Policy for Digital Identity Verification Standards'. Seems like a lot of hoops to jump through just to prove who I am online. What's your take?",
+  "r1": "I understand your concern. Many people initially feel that way. The policy aims to enhance online security and reduce identity theft by establishing consistent verification standards across platforms. While it might seem like more steps initially, the long-term goal is to create a safer and more trustworthy digital environment for everyone.",
+  "p2": "Safer environment? Sounds good on paper, but realistically, won't this just make it harder for ordinary people to access basic services? And what about privacy? Are we just giving the government even more control over our lives?",
+  "r2": "Those are valid points. Accessibility is a key consideration, and the policy includes provisions for diverse methods of verification to ensure inclusivity. Regarding privacy, the policy mandates strict data protection protocols and limits the government's access to verified data to specific, legally defined circumstances, with oversight to prevent misuse.",
+  "p3": "Hmm, okay. I hadn't considered the diverse methods they mentioned. And the data protection protocols are reassuring. Thinking about all the phishing scams and identity theft going around, maybe a little extra security isn't such a bad thing after all. Perhaps this policy is a step in the right direction to make things safer for everyone."
+}

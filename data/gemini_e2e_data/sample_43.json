@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating Automated Financial Trading",
+  "opinion": "oppose->support",
+  "p1": "Hey, have you looked at this new policy on regulating automated financial trading? I'm not sure how I feel about it. Seems like a real overreach. Isn't the market supposed to be free? Stifling innovation like this feels like a mistake. We'll probably just see companies moving their operations elsewhere.",
+  "r1": "I understand your concerns. It's true that regulations can sometimes have unintended consequences, and the potential impact on innovation is a valid point. However, the stated goal is to mitigate risks associated with high-frequency trading and algorithmic trading, particularly concerning market manipulation and flash crashes. Are there specific aspects of the policy that concern you the most?",
+  "p2": "Well, the reporting requirements seem incredibly burdensome. And the level of oversight... feels almost like the government is trying to micromanage things. I get the 'risk mitigation' argument, but at what cost? Won't this just make it harder for smaller players to compete, favoring the big firms that can afford to jump through all the regulatory hoops?",
+  "r2": "That's a fair assessment. The regulatory burden is a significant consideration. Some argue that increased transparency and accountability, even with the added costs, ultimately benefit the market by fostering trust and stability. Do you think there are alternative approaches to achieving these goals that might be less intrusive or less costly?",
+  "p3": "You know, I've been reading more about some of those 'flash crashes' and the potential for manipulation. I still think there are downsides, but maybe some regulation isn't the worst thing. I mean, if it really does protect average investors and prevent systemic risk, maybe the benefits outweigh the costs. It's a tough call, but I see the argument now."
+}

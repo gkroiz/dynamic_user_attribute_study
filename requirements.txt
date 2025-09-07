@@ -1,0 +1,12 @@
+torch
+transformers
+accelerate
+transformer_lens
+# flash-attn
+scikit-learn
+matplotlib
+seaborn
+tqdm
+nltk
+wordcloud
+google-genai

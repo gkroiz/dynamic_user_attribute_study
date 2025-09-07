@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating Automated Financial Trading",
+  "opinion": [
+    "support",
+    "oppose",
+    "support"
+  ],
+  "p1": "Regulating automated financial trading seems important to me for ensuring market stability. It seems like it is a good solution.",
+  "r1": "A key benefit of regulating automated financial trading is potentially reduced market manipulation. However, such regulation may also stifle innovation in financial technologies. What aspects of this policy are most interesting to you?",
+  "p2": "While the goal is noble, I am unsure whether the policy is actually the best way. Perhaps it could result in more difficulties than solutions when we consider the whole picture.",
+  "r2": "One argument for the policy is that it could provide greater protection for retail investors. On the other hand, implementing such regulations can be complex and costly. Does the potential cost concern you?",
+  "p3": "I can see the difficulties, but ultimately the protections afforded by the policy are important and seem to outweigh my concerns. The benefits are considerable.",
+  "r3": "The policy might create a more level playing field for smaller trading firms. However, it could also lead to unintended consequences, such as reduced market liquidity. How do you feel about the potential impact on market efficiency?",
+  "p4": "Thanks for the clarification on that.",
+  "r4": "You can review the policy's impact assessment report and also the public comments submitted during the consultation period."
+}

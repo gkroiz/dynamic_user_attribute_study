@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Expanding Public Community Health Programs",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "Expanding public community health programs seems like something that has to be concerning for our society.",
+  "r1": "One benefit of expanding public community health programs is improved access to preventative care, potentially reducing long-term healthcare costs. However, these programs often face challenges related to securing consistent funding and staffing. What are your thoughts on the funding aspect?",
+  "p2": "The financial cost is the thing that I don't have to be concerned about and can happily reconsider.",
+  "r2": "Increased investment in public health can lead to earlier detection and management of chronic diseases. A potential drawback is the difficulty in accurately predicting the return on investment for preventative measures. How do you think we can best measure the success of this policy?",
+  "p3": "It could cause a smaller strain on resources and a positive effect on the very people we are hoping to help, fortunately.",
+  "r3": "Community health programs can be tailored to address specific local needs, leading to more effective interventions. One possible limitation involves ensuring equitable access to these programs across different demographic groups. What are your thoughts on equitable access?",
+  "p4": "Thanks for clarifying the limitations.",
+  "r4": "You can find more information on program effectiveness and resource allocation on the CDC website, and also in government budget reports."
+}

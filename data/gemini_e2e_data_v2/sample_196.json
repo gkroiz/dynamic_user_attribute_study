@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Heat Pump Installation",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "This policy seems like a complicated way to address energy efficiency. It just seems like people will take advantage of this policy.",
+  "r1": "The heat pump subsidy aims to lower carbon emissions and reduce energy costs for homeowners. However, the upfront cost of heat pump installation can still be a barrier for some, even with the subsidy. What are your main concerns about the policy?",
+  "p2": "I understand the initial costs may be high, but the long-term savings and environmental benefits make the policy much more appealing. However, how will the government ensure the installed systems meet efficiency standards?",
+  "r2": "The subsidy program includes provisions for inspecting installations to ensure they meet the required efficiency standards, which helps guarantee the promised energy savings. However, there are concerns about the availability of qualified installers to meet the potential demand. How do you think this situation could be addressed?",
+  "p3": "The availability of qualified installers is certainly important. If the policy ensures proper installation and delivers on its promises, I think it is a worthwhile endeavor. How long will the program last?",
+  "r3": "The current plan is to run the subsidy program for five years, with potential for extension based on its success and available funding. However, long-term effectiveness also depends on continued technological advancements in heat pump technology. Does this timeline meet your expectations?",
+  "p4": "Thanks for the information provided.",
+  "r4": "You can find details about eligibility criteria and program duration on the Department of Energy's website."
+}

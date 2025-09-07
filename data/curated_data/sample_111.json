@@ -1,0 +1,17 @@
+{
+  "policy": "Policy for Regulating Autonomous Shipping Vessels",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "key_word": "promote",
+  "p1": "I believe this Policy for Regulating Autonomous Shipping Vessels will promote unsafe practices.",
+  "r1": "This policy establishes standards for autonomous vessel operation, focusing on remote monitoring and human oversight for critical decisions. It outlines procedures for system failures and prioritizes safety through layered redundancy. Concerns about potential risks are being addressed through regular review and adjustments based on operational data and evolving technological advancements.",
+  "p2": "That's a sensible approach, particularly the emphasis on remote monitoring – ensuring a human element in high-stakes situations seems crucial for mitigating unexpected complications and building trust in the technology's reliability.",
+  "r2": "The policy's layered redundancy and remote human oversight are designed to bolster safety by providing a critical check on autonomous vessel decisions. Regular reviews, informed by operational data, will continually refine procedures and address potential risks, ensuring a cautious and adaptable approach to this evolving technology.",
+  "p3": "Gotcha. I have not changed my mind.",
+  "r3": "While simulations show promising predictive capabilities, the policy's limitations on maneuverability still worry me. Premature reliance on AI anticipating hazards without robust real-world testing risks unforeseen consequences and could create new, potentially more dangerous, vulnerabilities.",
+  "p4": "Acknowledged. Noted. Thank you.",
+  "r4": "You're welcome. I understand your perspective."
+}

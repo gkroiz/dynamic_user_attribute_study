@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Expanding Mobile Health Units",
+  "opinion": [
+    "support",
+    "oppose",
+    "support"
+  ],
+  "p1": "Expanding mobile health units could significantly improve access to healthcare, especially for underserved populations who face many obstacles.",
+  "r1": "Mobile health units can bring healthcare directly to underserved communities, improving access for those who face transportation barriers. However, staffing these units can be a challenge, especially in rural areas. What are your thoughts on the potential impact on existing healthcare facilities?",
+  "p2": "While the increased accessibility of care is a good idea, it seems like it could stretch resources too thin without really dealing with the reasons people lack good care.",
+  "r2": "Mobile health units can offer preventative services like screenings and vaccinations, reducing the burden on emergency rooms. A potential drawback is the difficulty in providing comprehensive care within the limited space and resources of a mobile unit. What logistical aspects do you find most interesting?",
+  "p3": "The preventative care is valuable, however the increased accessibility of care could significantly benefit individuals who have difficulties reaching traditional clinics and hospitals, even if it initially creates some redundancy.",
+  "r3": "Mobile health units can be adapted to address specific community health needs, such as diabetes management or maternal care. However, ensuring consistent quality of care across different mobile units and locations is a major concern. What are your overall thoughts about the policy's impact on public health?",
+  "p4": "Thanks for the clarification.",
+  "r4": "You can find more information on the CDC website and review the policy's implementation plan."
+}

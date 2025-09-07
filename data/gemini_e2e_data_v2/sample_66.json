@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Energy-Efficient Appliance Standards",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "I think the policy for energy-efficient appliance standards is a good step forward; it will help to reduce our overall energy consumption.",
+  "r1": "The policy aims to lower energy consumption, potentially saving consumers money on utility bills. However, manufacturers might face increased production costs to meet these new standards. Do you have any specific concerns about how this might affect consumers?",
+  "p2": "While the long-term goals are beneficial, I am worried that this policy might place an undue financial burden on lower-income families who cannot afford to replace their older, functioning appliances immediately.",
+  "r2": "You're right that upfront costs could be a barrier for some. The policy does offer potential rebates and incentives to help with the transition. What are your thoughts on the effectiveness of those rebate programs?",
+  "p3": "Even with the rebates, I still think this is an overreach that restricts consumer choice and dictates what products people can purchase, which is concerning.",
+  "r3": "The standards do limit the availability of less efficient models. On the other hand, they encourage innovation in energy-saving technologies. How do you weigh the benefits of innovation versus the limitations on choice?",
+  "p4": "Thanks for clarifying.",
+  "r4": "You can find more information, including details on specific appliance standards and rebate programs, on the Department of Energy's website."
+}

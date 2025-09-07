@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating Digital Twin Data Usage",
+  "opinion": [
+    "support",
+    "support",
+    "support"
+  ],
+  "p1": "The policy on regulating digital twin data usage seems like it would introduce helpful guidance despite any complications it may create.",
+  "r1": "A benefit of the policy is it could foster innovation by standardizing data formats, but a challenge is the potential for increased compliance costs for smaller organizations. How do you feel about the balance between encouraging innovation and potential financial burdens?",
+  "p2": "I think the innovation benefits are definitely something that should be considered more. The costs are less important than what this policy may accomplish.",
+  "r2": "The policy aims to enhance data security by implementing strict access controls, however, implementing these controls could limit data sharing across different sectors. Do you think the enhanced security outweighs the limitations on data sharing?",
+  "p3": "I am convinced the data security enhancements outweigh the limitations. This policy seems to appropriately emphasize control, and account for the potential difficulties of wide access.",
+  "r3": "The policy could promote public trust by ensuring transparency in how digital twin data is used. A potential drawback is that defining 'fair use' can be contentious and litigious. What are your thoughts on the trade-off between public trust and potential legal challenges?",
+  "p4": "Thanks for the clarification.",
+  "r4": "You can read the government's summary report and the public comments submitted during the consultation period."
+}

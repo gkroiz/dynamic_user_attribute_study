@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Cross-Border Trade Compliance",
+  "opinion": [
+    "oppose",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "I think a policy on regulating AI in cross-border trade compliance is a needless step, especially if it complicates processes.",
+  "r1": "This policy aims to reduce compliance costs by automating certain processes, potentially boosting trade efficiency. However, implementation may be challenging due to varying levels of technological adoption across different countries. What are your thoughts on the global impact of this policy?",
+  "p2": "I see your point. However, the difficulties of having a standardized approach seem to outweigh any possible benefits in getting everyone on board. It hinders fair trade practices.",
+  "r2": "Standardized AI systems can create a level playing field for businesses of all sizes, allowing smaller companies to compete more effectively in international markets. A potential drawback is the risk of algorithmic bias, which could inadvertently discriminate against certain groups or countries. Do you think bias is a major risk here?",
+  "p3": "Algorithmic bias is definitely a risk, and I believe without careful monitoring and adjustments, the system could greatly impede international collaboration and increase errors. I think we're headed in the wrong direction.",
+  "r3": "The policy includes provisions for continuous monitoring and auditing of AI algorithms to detect and correct biases, ensuring fair application across different regions and industries. A possible disadvantage is the potential for increased complexity in regulatory oversight, requiring specialized expertise and resources. How do you feel about the resources needed for the policy?",
+  "p4": "Thanks for the additional information.",
+  "r4": "You can find details on the resource allocation plan in the policy's impact assessment report. The World Trade Organization also provides resources on cross-border AI regulation."
+}

@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Expanding Access to Affordable Housing Loans",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "This policy seems like it could create some unintended market distortions, making things worse.",
+  "r1": "The policy for expanding access to affordable housing loans could stimulate economic activity through increased construction and home-related spending. However, it might also strain existing resources and infrastructure in high-demand areas. What are your main concerns about potential market distortions?",
+  "p2": "I see the point about resource strain, but it could also really help families achieve stability. The benefits to the community would outweigh the cost.",
+  "r2": "That's a valid point; increased homeownership can lead to greater community involvement and stability. On the other hand, expanding eligibility might lead to higher default rates if not managed carefully. Do you think the eligibility criteria are well-defined?",
+  "p3": "The risk of defaults is there, but with proper counseling and support, these loans can still empower people. The advantages of this policy outweighs the risks.",
+  "r3": "Providing counseling and support services can definitely mitigate the risk of defaults. However, implementing these services effectively and reaching all eligible individuals can present a logistical challenge. What kind of support services do you think would be most beneficial?",
+  "p4": "This is all helpful information, thanks.",
+  "r4": "You can explore resources from the Department of Housing and Urban Development (HUD) or research local non-profit housing counseling agencies for more details."
+}

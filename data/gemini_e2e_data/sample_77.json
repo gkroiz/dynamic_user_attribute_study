@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating Algorithmic Credit Scoring",
+  "opinion": "oppose->oppose",
+  "p1": "Hey! Have you had a chance to look at this new policy on regulating algorithmic credit scoring? I'm trying to wrap my head around it. Seems like a lot of extra steps for something that was already working relatively smoothly, no?",
+  "r1": "Hi there! Yes, I've processed the details of the \"Policy on Regulating Algorithmic Credit Scoring.\" It aims to increase transparency and fairness in lending decisions by requiring explanations of how algorithms arrive at credit scores and mandating audits for potential biases. Are there specific aspects you find cumbersome or potentially hindering the efficiency you mentioned?",
+  "p2": "Well, it's just... won't all these audits and 'explanations' just make it harder for smaller lenders to compete? The big banks have entire departments dedicated to compliance. My worry is this will stifle innovation and ultimately hurt consumers by limiting access to credit from non-traditional sources. What's your take on that potential impact?",
+  "r2": "That's a valid concern. It is true that compliance costs could disproportionately affect smaller lenders and potentially lead to consolidation in the lending market. However, proponents of the policy argue that the long-term benefits of increased fairness and reduced discriminatory practices outweigh these costs. They believe a more level playing field, albeit with higher barriers to entry, will ultimately benefit consumers by ensuring equitable access to credit.",
+  "p3": "Equitable access? Come on. Doesn't it also mean less access *overall*? If lenders are scared to use innovative scoring methods because they might get flagged in an audit, aren't they just going to revert to the old, very restrictive models? Where's the progress in that? We'll be back in the dark ages of credit, and that helps nobody."
+}

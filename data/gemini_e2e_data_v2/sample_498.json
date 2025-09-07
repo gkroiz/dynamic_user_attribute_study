@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Electric School Bus Programs",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "It seems like subsidizing electric school bus programs could really benefit our communities by reducing pollution where children are most vulnerable.",
+  "r1": "Electric school buses can significantly reduce greenhouse gas emissions and improve air quality around schools. However, the initial cost of purchasing electric buses is considerably higher than traditional diesel buses, which can be a barrier for many school districts. How do you think these costs should be managed?",
+  "p2": "While cleaner air is certainly desirable, I think that these costs are prohibitive, and the subsidy might create an unsustainable dependence on government funding.",
+  "r2": "Subsidies can indeed help offset the higher upfront costs and encourage adoption. On the other hand, relying heavily on subsidies without a plan for long-term financial sustainability could lead to problems when funding is reduced or eliminated. What are your thoughts on how the program's effectiveness should be evaluated?",
+  "p3": "Even if the numbers look good initially, I worry that these buses will just shift costs down the line, leading to expensive battery replacements and strained local power grids.",
+  "r3": "Electric school buses can contribute to grid stabilization through vehicle-to-grid technology, allowing buses to supply energy back to the grid during peak demand. However, the long-term costs, including battery replacement and infrastructure upgrades, are still uncertain and could impact the overall cost-effectiveness. Are there particular aspects of these costs that concern you most?",
+  "p4": "Thanks for clarifying some of this.",
+  "r4": "You can review the EPA's Clean School Bus Program documentation and also explore case studies of school districts that have already implemented electric bus programs to learn more."
+}

@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating Neuroenhancement Implants",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "I believe regulating neuroenhancement implants is a complicated idea given their potential to affect cognitive functions and overall quality of life.",
+  "r1": "The policy aims to ensure equitable access to neuroenhancements, potentially boosting productivity and well-being. However, there are concerns about the long-term health effects and the potential for creating a divide between the enhanced and unenhanced. What are your thoughts on the safety testing requirements?",
+  "p2": "While equitable access is desirable, the policy also promises greater autonomy over one's body and cognitive choices, especially if safety standards are already quite stringent.",
+  "r2": "The policy outlines clear guidelines for implantation procedures, potentially reducing risks. It also seeks to prevent the misuse of neuroenhancements for illegal activities or unfair advantages. Do you have any concerns about the impact on innovation in the neurotechnology field?",
+  "p3": "It seems to me that it will advance innovation, with its structured oversight that protects small companies and individual researchers from unnecessary risks.",
+  "r3": "The policy includes provisions for expedited review of certain low-risk devices, promoting faster access to beneficial enhancements. However, some argue that the definition of 'low-risk' might be too narrow, excluding potentially groundbreaking technologies. What is your opinion of the enforcement mechanisms outlined in the policy?",
+  "p4": "Thanks for the information.",
+  "r4": "You can read the full policy document on the government website, or consult the summary report published by the Ethics Committee."
+}

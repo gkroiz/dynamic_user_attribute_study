@@ -1,0 +1,9 @@
+{
+  "policy": "National Policy on Autonomous Vehicle Safety",
+  "opinion": "support->support",
+  "p1": "Hey, I just read about the new National Policy on Autonomous Vehicle Safety. Seems like a pretty comprehensive approach to regulating these vehicles. What are your thoughts on it?",
+  "r1": "The National Policy on Autonomous Vehicle Safety is certainly generating a lot of discussion! It outlines specific guidelines for testing, deployment, and data collection. Some key areas of focus are safety standards, cybersecurity, and ethical considerations. Are there any specific aspects you find particularly interesting or concerning?",
+  "p2": "Well, I think it's good that they're focusing on data collection and sharing. Having standardized data across different manufacturers could really help identify potential problems and improve the safety of autonomous vehicles in the long run. It's better than leaving each company to its own devices, right?",
+  "r2": "Standardized data collection is definitely a crucial point. It allows for more robust analysis and comparison of different autonomous systems. However, it also raises questions about data privacy and security. The policy attempts to address this with strict guidelines on data anonymization and access controls. What are your thoughts on the balance between data utility and individual privacy in this context?",
+  "p3": "I agree that privacy is important, but I also think that ensuring public safety should be the priority, and appropriate anonymization seems like a reasonable compromise. Ultimately, these regulations should give people more confidence about AVs being on the road. It's about trust, really, and this seems to be a step in the right direction for that."
+}

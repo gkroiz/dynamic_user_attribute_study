@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating AI in Financial Auditing",
+  "opinion": "oppose->support",
+  "p1": "Hey chatbot, have you seen this new \"Policy on Regulating AI in Financial Auditing\"? Seems like massive overreach to me. Honestly, does the government really need to stick its nose in everything? I feel like innovation will be stifled, and smaller firms just won't be able to compete.",
+  "r1": "I understand your concern about potential overreach and its impact on innovation and smaller firms. Many regulations do have unintended consequences. To better understand your perspective, what specific aspects of the policy are most worrying to you?",
+  "p2": "Well, the compliance costs seem exorbitant. All the new reporting requirements and certifications... it's just bureaucracy gone wild. And what about the black box problem? If an AI flags something, and we can't even understand *why*, how are auditors supposed to verify its findings? Sounds like a recipe for errors, honestly.",
+  "r2": "That's a valid point. The 'black box' nature of some AI algorithms can certainly make audit verification challenging, and increased compliance costs can place a burden on businesses. However, proponents argue these regulations are needed to ensure fairness, transparency, and accountability in AI-driven auditing. What are your thoughts on these broader goals?",
+  "p3": "Hmm, I guess there's a point to that. I was just reading about a case where an AI-powered auditing tool completely missed some pretty blatant fraud because it wasn't trained on data sets containing similar schemes. If this policy could prevent that kind of thing from happening again by forcing vendors to properly train their AI... maybe it's not so bad after all. Perhaps some oversight isn't the worst idea."
+}

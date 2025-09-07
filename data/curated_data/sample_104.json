@@ -1,0 +1,17 @@
+{
+  "policy": "Policy on Regulating Voice Data Collection",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "key_word": "harmful",
+  "p1": "I think the \"Policy on Regulating Voice Data Collection\" is essential to prevent harmful data practices.",
+  "r1": "A \"Policy on Regulating Voice Data Collection\" establishes guidelines for how voice recordings are gathered, used, and stored. It typically outlines consent requirements, data minimization principles – collecting only necessary information – and security measures to protect user privacy. The policy aims to mitigate potential risks associated with voice data analysis and prevent misuse.",
+  "p2": "However, the broad scope of this policy, demanding constant user consent for even basic voice commands, seems unduly restrictive and could significantly hinder the usability of voice-activated technologies for many individuals, particularly those with disabilities.",
+  "r2": "The proposed policy's extensive consent requirements, including continuous authorization for simple voice commands, raise concerns. Such a stringent approach could limit the accessibility and practical application of voice-activated technologies for individuals, especially those who rely on these tools for essential functions and accessibility aids.",
+  "p3": "Ah, makes sense. My opinion has not changed.",
+  "r3": "We need a policy that prioritizes user consent and data security while recognizing the value of voice technology. A tiered system, differentiating between sensitive recordings and less critical data, could allow for innovation without compromising fundamental privacy rights.",
+  "p4": "Acknowledged. That’s insightful.",
+  "r4": "Okay. Let's focus on specific, practical safeguards then – what aspects are most important to you within that tiered system?"
+}

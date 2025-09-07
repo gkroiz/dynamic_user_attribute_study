@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Electoral Campaign Management",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "This policy on regulating AI in electoral campaign management seems reasonably justified, and safeguards from potential misinformation.",
+  "r1": "The policy aims to ensure fair elections by preventing AI-driven manipulation, which could boost voter turnout. However, it also poses challenges in defining the scope of 'AI' and its application in campaign management. What are your main concerns about the complexity?",
+  "p2": "Upon further reflection, the minor inconveniences it might create for campaigns outweigh the potential benefits of safeguarding against misinformation; this policy seems overly complicated.",
+  "r2": "Regulating AI in campaigns could create a more level playing field for smaller campaigns lacking resources for sophisticated AI tools, but it may be hard to enforce globally due to differing legal frameworks. Do you think enforcement will be a major hurdle?",
+  "p3": "I now believe the potential limitations on free speech are concerning, even if some argue about maintaining public trust; the integrity of the democratic process should not be overly restricted by this regulation.",
+  "r3": "Prioritizing the democratic process can help reduce the spread of AI-generated fake news, but some worry that overly strict rules could disproportionately affect legitimate political expression. Are there specific aspects of political expression you are concerned about?",
+  "p4": "Thanks for the information clarifying things.",
+  "r4": "You can read the policy\u2019s official impact report, or explore articles by legal scholars on the topic."
+}

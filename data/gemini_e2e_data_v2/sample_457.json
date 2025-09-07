@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Scientific Publishing",
+  "opinion": [
+    "oppose",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "This policy on regulating AI in scientific publishing seems like an unnecessary step, complicating research that is already rigorous. I think it's important to promote innovation despite the risks.",
+  "r1": "The policy aims to increase transparency by requiring authors to disclose AI's role in their research. However, defining 'significant' AI contribution can be subjective and hard to enforce. Do you think clear guidelines can address this subjectivity?",
+  "p2": "I believe establishing those guidelines is what makes the problem even larger. It might standardize the reporting process, which, in turn, can make it more bureaucratic for everyone involved in the field.",
+  "r2": "Standardized reporting could foster public trust in scientific findings. On the other hand, overly rigid standards might stifle the exploration of novel AI applications in research. How do you view this potential trade-off?",
+  "p3": "I think the risk of slowing down exploration outweighs the benefit of increased trustworthiness. Some innovations are key for scientific development, so this is an unnecessary trade-off that should not be made.",
+  "r3": "Increased confidence could lead to greater funding and support for research. However, some argue that regulation might disproportionately affect smaller research teams with limited resources for compliance. Does this seem fair?",
+  "p4": "Thanks for the clarification.",
+  "r4": "You can read the policy's implementation guidelines and the comments submitted during the public consultation period."
+}

@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating Blockchain Voting Systems",
+  "opinion": "support->oppose",
+  "p1": "Hey, I just read about the new \"Policy on Regulating Blockchain Voting Systems.\" Seems like a good step to ensure our elections are secure and transparent, right? Especially with all the talk about potential vulnerabilities.",
+  "r1": "I understand your perspective. Many people share the concern about election security. The policy aims to establish clear guidelines and standards for blockchain voting systems, focusing on auditability, security protocols, and data integrity. It's designed to mitigate risks associated with emerging technologies in the voting process.",
+  "p2": "Exactly! It's about building trust in the system. I was just wondering about the specifics, though. Does it cover things like open-source requirements or independent audits? Because without those, it feels like we're just transferring the problem to a new black box.",
+  "r2": "The policy mandates independent audits by certified cybersecurity firms, focusing on source code review and penetration testing. It encourages the use of open-source solutions where feasible, but doesn't strictly mandate it due to concerns about potential intellectual property issues with some existing systems. However, full transparency of the chosen system\u2019s architecture and data handling procedures is required.",
+  "p3": "Hmm, that open-source 'encouragement' is giving me pause. Reading further, it seems the certification process is controlled by a government board. Isn\u2019t that a little... centralized? And the approved vendors list... feels like it could easily become a gatekeeping mechanism, stifling innovation and potentially favoring certain political interests. Now, I am starting to worry about the policy's effect in the long run. I thought it would do good, but now... "
+}

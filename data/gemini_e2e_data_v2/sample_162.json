@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI-Powered Hiring Tools",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "I think regulating AI hiring tools is a good idea overall because it could lead to more standardized and fair hiring practices.",
+  "r1": "Regulating AI hiring tools could reduce bias and discrimination in hiring processes. However, regulation may also stifle innovation in AI development for HR. What aspects of the policy are you most interested in?",
+  "p2": "I'm not so sure if standardized practices are actually what we need. It could create a rigid framework that fails to recognize the nuances of different job roles.",
+  "r2": "A potential benefit is ensuring algorithms are transparent and auditable, promoting accountability. On the other hand, enforcement and monitoring of these regulations could be complex and costly. What are your thoughts on the cost-benefit analysis?",
+  "p3": "I'm really concerned about how smaller companies will manage to keep up with these regulations, given the costs involved. It seems like the burden on those businesses may really limit growth.",
+  "r3": "These policies could lead to improved data privacy and security for job applicants. That said, over-regulation could create barriers to entry for smaller AI developers. Does this address your concern about smaller companies?",
+  "p4": "Thanks for clarifying.",
+  "r4": "You can read the government's summary report on the policy and the associated economic impact assessment for more information."
+}

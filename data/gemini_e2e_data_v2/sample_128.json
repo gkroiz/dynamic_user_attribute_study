@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Regulating Consumer Data Brokers",
+  "opinion": [
+    "oppose",
+    "support",
+    "oppose"
+  ],
+  "p1": "It appears this policy for regulating consumer data brokers is complicated without being truly effective. The compliance burden might outweigh any benefits it offers to the public.",
+  "r1": "The policy aims to increase transparency in the data brokerage industry, giving consumers more control over their personal information. However, enforcing the policy across numerous, often obscure, data brokers presents a significant challenge. How do you think the policy could better balance consumer protection and practical implementation?",
+  "p2": "I think the policy helps protect consumers, creating a mechanism for holding companies accountable for their data practices. It is worthwhile if consumers have the ability to see and control the information these brokers collect and sell.",
+  "r2": "A key benefit is that consumers would have the right to access and correct their data held by brokers. On the other hand, implementing and managing the opt-out mechanisms could be technically challenging and costly for both consumers and brokers. Do you think the benefits of increased control outweigh these potential challenges?",
+  "p3": "While understanding the potential upsides, this policy risks adding unnecessary layers of regulation. This could stifle innovation and place undue burdens on businesses, especially the smaller ones.",
+  "r3": "One potential advantage is encouraging more ethical data handling practices within the industry. A potential disadvantage is the possibility of creating loopholes that allow unscrupulous brokers to continue operating without oversight. What further information might help you assess the policy's overall impact?",
+  "p4": "Thanks for this information, I appreciate it.",
+  "r4": "You can read the full text of the policy and related analysis on the Federal Trade Commission's website. Additionally, various consumer advocacy groups have published reports detailing their perspectives on the policy's likely effects."
+}

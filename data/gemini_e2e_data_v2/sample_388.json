@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI-Powered Recruitment Tools",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "This policy on regulating AI-powered recruitment tools seems unnecessary; it will probably just make things more complicated for businesses without actually addressing any real problems.",
+  "r1": "The policy aims to promote fairness and reduce bias in hiring processes, which can lead to a more diverse workforce. However, it also presents challenges in terms of implementation and ongoing monitoring to ensure compliance. Do you have any specific concerns about the policy's potential impact?",
+  "p2": "Actually, I see the point about reducing bias. There could be some benefits to standardizing how AI is used for recruitment. It's important to consider that AI tools currently in place could unintentionally perpetuate existing inequalities.",
+  "r2": "That's a valid point. Standardizing AI use can promote equitable outcomes, but over-regulation may also stifle innovation and limit the flexibility of businesses to adapt to evolving needs. Are there specific aspects of standardization that you find compelling?",
+  "p3": "I am thinking that the policy addresses a real gap. It's beneficial that the policy tries to ensure fairness. This is especially true since AI is increasingly used, it makes sense to have some kind of oversight.",
+  "r3": "Increased fairness and oversight are potential benefits. On the other hand, the policy's effectiveness depends heavily on consistent enforcement and may require significant resources. What aspects of enforcement are most important to you?",
+  "p4": "Thanks for clarifying the policy.",
+  "r4": "You can find more detailed information on the government's website or consult with legal experts specializing in AI regulations."
+}

@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Expanding Disaster Relief Training Programs",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "Expanding disaster relief training programs seems like a good way to better prepare communities for emergencies, which is a definite positive.",
+  "r1": "Expanding disaster relief training can certainly improve community preparedness and resilience. However, it also requires significant funding and logistical planning, potentially straining existing resources. What aspects of the expansion concern you the most?",
+  "p2": "While preparedness is ideal, I think focusing on expanding the training programs might take resources away from immediate disaster relief efforts, which are ultimately more critical.",
+  "r2": "Shifting resources could indeed impact immediate relief efforts. On the other hand, more trained volunteers could allow for faster and more effective responses during disasters. Do you think there are alternative ways to address both preparedness and immediate response?",
+  "p3": "Even with additional training, it seems unlikely that volunteers would be able to effectively handle the chaos of a major disaster, particularly given the limited amount of realistic practical experience they would have.",
+  "r3": "Real-world disaster experience is difficult to replicate in training. However, even basic training can improve coordination and safety awareness among volunteers. What are your thoughts on the role of local organizations in disaster relief?",
+  "p4": "Thanks for the clarification.",
+  "r4": "You can find more information on community preparedness at ready.gov and the FEMA website."
+}

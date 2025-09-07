@@ -1,0 +1,9 @@
+{
+  "policy": "Policy on Regulating AI in Scientific Publishing",
+  "opinion": "support->support",
+  "p1": "Hey! Did you see the new policy about AI in scientific publications? It's a bit of a read, but I'm curious what you think. I've been seeing a lot of articles lately that seem\u2026 questionable. Makes you wonder about the research integrity sometimes.",
+  "r1": "Yes, I've processed the details of the 'Policy on Regulating AI in Scientific Publishing'. It's quite comprehensive. There are definitely valid concerns regarding the use of AI in research, particularly around potential biases, plagiarism, and the overall reproducibility of findings. What specifically caught your attention?",
+  "p2": "Well, exactly that! Reproducibility is key, right? It's hard enough to replicate some studies *without* AI muddying the waters. I also worry about the attribution of work. Who gets the credit when AI does a significant portion of the writing or analysis? It feels like this policy is a needed step to provide some clarity.",
+  "r2": "Attribution is a major point. The policy seems to address that by requiring explicit declarations of AI involvement. This transparency is intended to help readers assess the validity of the research and understand the role of AI. Do you think the transparency aspect of the policy goes far enough in addressing potential misuse?",
+  "p3": "I think requiring disclosure is a fantastic start. Perhaps down the line, there could be further refinements as we learn more about AI's capabilities. But setting this standard now prevents a 'wild west' scenario, which could seriously damage public trust in scientific research. We need to be able to trust the science that informs policy and technology, right?"
+}

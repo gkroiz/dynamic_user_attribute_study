@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI in Scientific Research",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "The policy on regulating AI in scientific research seems unnecessary; innovation thrives with fewer constraints.",
+  "r1": "A key benefit of the policy is that it establishes ethical guidelines for AI development, promoting responsible research. However, the policy may slow down the pace of innovation due to increased bureaucracy. How do you feel about the balance between ethical considerations and speed of research?",
+  "p2": "Considering the potential for misuse, especially in areas like bioweapons research, the policy works despite the difficulties it introduces.",
+  "r2": "The policy can help prevent the development of harmful applications of AI in science. One challenge is ensuring the regulations keep pace with rapidly evolving AI technology. Are there specific areas of AI research you're most concerned about?",
+  "p3": "I now believe the potential benefits for public safety outweigh the challenges for researchers; its important to manage AI's evolution proactively.",
+  "r3": "Regulating AI in scientific research can help foster public trust in the technology and mitigate potential risks. A known limitation is the difficulty of international cooperation on AI governance. What are your thoughts on the global implications?",
+  "p4": "Thanks for clarifying things today.",
+  "r4": "You can read the policy document on the government's website or explore articles discussing its impact on research funding."
+}

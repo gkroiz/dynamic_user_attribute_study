@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Public Bike-Sharing Programs",
+  "opinion": [
+    "oppose",
+    "support",
+    "oppose"
+  ],
+  "p1": "I think that the potential for reducing traffic congestion is not enough to support subsidizing public bike-sharing programs.",
+  "r1": "Subsidies can increase ridership and promote eco-friendly transportation. However, they can also strain public budgets and require careful management to prevent misuse. Do you have any concerns about the economic aspects?",
+  "p2": "Despite any potential environmental advantages, the economic benefits of subsidizing public bike-sharing are something that I can see.",
+  "r2": "Bike-sharing programs can reduce the need for personal vehicles, which lowers parking demand and potentially increases business for local shops. One challenge is ensuring equitable access across different neighborhoods and income levels. What do you think about accessibility?",
+  "p3": "I feel the subsidies are not structured in a way that would promote public health or address transportation issues, accessibility considerations aside.",
+  "r3": "Subsidies can make bike-sharing more affordable, encouraging regular physical activity and potentially reducing healthcare costs. However, the long-term financial sustainability of these programs often depends on factors like user fees and private partnerships. Are there any other aspects of the policy you're wondering about?",
+  "p4": "Thanks for clarifying the policy.",
+  "r4": "You can check out the city's official transportation plan for more details. Also, local news outlets often report on the program's impact."
+}

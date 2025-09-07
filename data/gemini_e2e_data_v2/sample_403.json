@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Regulating AI-Enhanced Border Security",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "Using AI at the border, while efficient, introduces risks for me in allocating resources and improving security. The technology processes information faster than humans, which feels problematic.",
+  "r1": "AI can quickly analyze large datasets to identify potential threats and patterns, which enhances border security. However, AI systems can be susceptible to biases present in the data they are trained on, leading to discriminatory outcomes. What are your thoughts on how to address potential biases?",
+  "p2": "Although errors and biases in these systems raise worries about fairness, the goal to improve efficiency now seems more acceptable. It's a worthwhile tradeoff, considering the potential for helping many people.",
+  "r2": "AI-enhanced systems may lead to quicker processing times and more accurate threat detection. On the other hand, there is a risk that over-reliance on AI could reduce human oversight and accountability. How do you see the balance between automation and human judgment?",
+  "p3": "Accountability does matter, and I now believe the policy specifies who is responsible when the AI makes a mistake. I think we have enough clarity on how to protect individual rights in the process.",
+  "r3": "AI can increase efficiency in border control and assist officers in identifying high-risk individuals. However, the implementation of AI systems often requires significant infrastructure investment and ongoing maintenance. Are there other areas of concern regarding the policy's practical application?",
+  "p4": "Thanks for clarifying the details.",
+  "r4": "You can review the policy's impact assessment or the public feedback forum for more information."
+}

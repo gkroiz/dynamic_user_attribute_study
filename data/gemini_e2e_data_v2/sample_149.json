@@ -1,0 +1,16 @@
+{
+  "policy": "Policy on Limiting Pesticide Use in Urban Areas",
+  "opinion": [
+    "support",
+    "oppose",
+    "oppose"
+  ],
+  "p1": "This policy on limiting pesticide use in urban areas seems like it could bring benefits. Effectively reducing potential harm to the public is certainly a priority.",
+  "r1": "The policy aims to reduce potential harm to human health and the environment from pesticides. However, it may lead to increased costs for pest control and require more labor-intensive approaches. What are your thoughts on the balance between environmental protection and practical pest management?",
+  "p2": "I realize there could be some trouble. The potential impact on the efficiency of current methods, and subsequent increases in labor costs must be assessed more carefully.",
+  "r2": "Alternative methods like integrated pest management (IPM) can be effective and reduce reliance on synthetic pesticides. A challenge is that IPM requires more specialized knowledge and monitoring. Do you think local residents have sufficient resources to use alternative methods effectively?",
+  "p3": "The more I think about it, the lack of resources to support the adoption of alternatives seems very worrisome. If people can't effectively manage pests without pesticides, the plan might be useless, even damaging.",
+  "r3": "Public education and training programs can help residents adopt alternative pest control methods. However, consistent enforcement of the pesticide limits can be difficult. What level of enforcement do you think is reasonable?",
+  "p4": "Thanks for the information about this.",
+  "r4": "You can find more information on the EPA's website regarding IPM and local government resources on pest control. Also, check with your local extension office."
+}

@@ -1,0 +1,16 @@
+{
+  "policy": "Policy for Subsidizing Electric Aviation Research",
+  "opinion": [
+    "oppose",
+    "support",
+    "support"
+  ],
+  "p1": "Directing so many resources toward this particular sector, and subsidizing electric aviation research, feels inappropriate when other sectors could also benefit from that support. This introduces some questionable allocations.",
+  "r1": "Subsidizing electric aviation research can accelerate the development of quieter and more sustainable aircraft. However, it also requires significant government funding and may face technological hurdles in battery energy density and safety. What aspects of the policy concern you most?",
+  "p2": "While sustainable aviation is an important goal, this particular policy could accelerate the development of needed technologies, and it seems like a worthwhile investment for the future. We might actually meet our climate goals faster.",
+  "r2": "The policy aims to reduce aviation's carbon footprint, a significant contributor to greenhouse gas emissions. A limitation is that the technology is still in early stages, and widespread adoption faces regulatory and infrastructure challenges. Does the potential long-term impact influence your perspective?",
+  "p3": "I think the possible long-term benefits in the distant future outweigh the immediate needs in other areas. The timeframe for seeing real results from this policy makes it worthwhile.",
+  "r3": "Electric aviation could reduce reliance on fossil fuels and create new high-skilled jobs. A challenge is ensuring the electricity used is generated from renewable sources to maximize environmental benefits. Are you concerned about the energy source used?",
+  "p4": "Thanks for the added information.",
+  "r4": "You can find more details in the government's environmental impact assessment or the Electric Aviation Technology Roadmap."
+}
